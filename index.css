@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Base resets & custom scrollbar */
+html, body {
+  font-family: var(--font-sans);
+  background-color: #050505 !important; /* Pure modern dark background */
+  color: #ffffff !important;
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+::-webkit-scrollbar-thumb {
+  background: #222222;
+  border-radius: 4px;
+  border: 2px solid #080808;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #333333;
+}
+
+/* Global Bold Typography Heading Overrides */
+h1, h2, h3, h4, h5, h6, .font-display {
+  font-family: var(--font-display), var(--font-sans) !important;
+  font-weight: 800 !important; /* Extreme Bold weight for headings */
+  letter-spacing: -0.03em !important; /* Tight tracking */
+  color: #ffffff !important;
+}
+
+/* Adjust secondary titles/labels for premium rhythm */
+.text-gray-400 {
+  color: rgba(255, 255, 255, 0.5) !important;
+}
+.text-gray-500 {
+  color: rgba(255, 255, 255, 0.35) !important;
+}
+.text-white\/40, .text-white\/30, .text-gray-600 {
+  color: rgba(255, 255, 255, 0.3) !important;
+}
+
+/* Overriding utility backgrounds to conform to the strict palette of the design theme */
+.bg-gray-950, .bg-slate-950, .bg-zinc-950, .bg-black {
+  background-color: #050505 !important;
+}
+
+.bg-gray-900, .bg-slate-900, .bg-zinc-900 {
+  background-color: #080808 !important;
+}
+
+/* Sidebar & secondary wrappers */
+aside, .aside-nav, .bg-gray-900\/60, .bg-gray-950\/60 {
+  background-color: #080808 !important;
+}
+
+/* Premium High-Contrast Buttons */
+button.bg-white, a.bg-white {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  font-weight: 800 !important;
+  border-radius: 0.75rem !important; /* rounded-xl */
+  transition: all 0.2s ease-in-out !important;
+}
+button.bg-white:hover, a.bg-white:hover {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+  transform: translateY(-1px);
+}
+
+/* Primary Accent Buttons */
+.bg-indigo-600, .bg-indigo-700, .bg-indigo-500, .from-indigo-600 {
+  background: #4f46e5 !important; /* Clean indigo-600 */
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  border-radius: 0.75rem !important;
+  box-shadow: none !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+}
+.bg-indigo-600:hover, .bg-indigo-700:hover, .bg-indigo-500:hover {
+  background: #4338ca !important; /* indigo-700 */
+}
+
+/* Elegant Theme Cards & Glassmorphism definitions */
+.glass {
+  background: rgba(8, 8, 8, 0.85) !important;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.glass-card {
+  background: #0F0F0F !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 1.5rem !important; /* 3xl border-radius */
+  box-shadow: none !important;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.glass-card:hover {
+  border-color: rgba(255, 255, 255, 0.2) !important;
+  background-color: #121212 !important;
+}
+
+/* Global Border overrides to white/10 for strict theme consistency */
+.border, .border-white\/5, .border-white\/10, .border-gray-800, .border-slate-800, .border-slate-900, .border-zinc-800 {
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Inline badges / chips matching design HTML */
+.bg-indigo-500\/10, .bg-indigo-500\/15, .bg-indigo-500\/20 {
+  background-color: rgba(99, 102, 241, 0.15) !important;
+  color: #818cf8 !important;
+  border: 1px solid rgba(99, 102, 241, 0.3) !important;
+}
+
+/* Beautiful Text Gradients */
+.text-gradient {
+  background: linear-gradient(135deg, #ffffff 0%, #a5b4fc 50%, #6366f1 100%) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+.text-gradient-purple {
+  background: linear-gradient(135deg, #f472b6 0%, #c084fc 50%, #818cf8 100%) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+/* Grid background accent style from design */
+.grid-bg {
+  background-size: 40px 40px;
+  background-image: linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+}
